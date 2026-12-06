@@ -1,0 +1,74 @@
+----------------
+clean_room
+   PrepareBedding
+      bedding_complete
+         check_bedding
+         restock_bedding
+   RemoveStains
+      stain_handling
+         RetryUntilSuccessful
+            clean_stain
+         ForceFailure
+            report_issue
+   replace_linen
+   ReplaceBlanket
+      Switch3
+         warm_duvet
+         light_blanket
+         autumn_duvet
+         spring_duvet
+----------------
+[INFO] [1796126818.818126283] [bt_orchestrator]: [BT] Старт місії, сезон: winter
+[1796126818.818]: clean_room                [36mIDLE[0m -> [33mRUNNING[0m
+[1796126818.818]: PrepareBedding            [36mIDLE[0m -> [33mRUNNING[0m
+[1796126818.818]: bedding_complete          [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126818.818506364] [bt_orchestrator]: [BT] check_bedding -> ціль 'check_bedding' ()
+[1796126818.820]: check_bedding             [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126818.914265739] [bt_orchestrator]: [BT] check_bedding -> FAILURE: Бракує: pillow
+[1796126818.914]: check_bedding             [33mRUNNING[0m -> [31mFAILURE[0m
+[INFO] [1796126818.914500284] [bt_orchestrator]: [BT] restock_bedding -> ціль 'restock_bedding' (pillow)
+[1796126818.915]: restock_bedding           [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126819.008588150] [bt_orchestrator]: [BT] restock_bedding -> SUCCESS: Доставлено з візка: pillow
+[1796126819.009]: restock_bedding           [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126819.009]: check_bedding             [31mFAILURE[0m -> [36mIDLE[0m
+[1796126819.009]: restock_bedding           [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126819.009]: bedding_complete          [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126819.009]: bedding_complete          [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126819.009]: PrepareBedding            [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126819.009]: RemoveStains              [36mIDLE[0m -> [33mRUNNING[0m
+[1796126819.009]: stain_handling            [36mIDLE[0m -> [33mRUNNING[0m
+[1796126819.009]: RetryUntilSuccessful      [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126819.008815371] [bt_orchestrator]: [BT] clean_stain -> ціль 'clean_stain' ()
+[1796126819.009]: clean_stain               [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126819.102956369] [bt_orchestrator]: [BT] clean_stain -> FAILURE: Пляма залишилась (спроба 1)
+[1796126819.103]: clean_stain               [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.103]: clean_stain               [31mFAILURE[0m -> [36mIDLE[0m
+[INFO] [1796126819.103188520] [bt_orchestrator]: [BT] clean_stain -> ціль 'clean_stain' ()
+[1796126819.103]: clean_stain               [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126819.197661529] [bt_orchestrator]: [BT] clean_stain -> FAILURE: Пляма залишилась (спроба 2)
+[1796126819.198]: clean_stain               [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.198]: clean_stain               [31mFAILURE[0m -> [36mIDLE[0m
+[INFO] [1796126819.197804390] [bt_orchestrator]: [BT] clean_stain -> ціль 'clean_stain' ()
+[1796126819.198]: clean_stain               [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126819.291760569] [bt_orchestrator]: [BT] clean_stain -> FAILURE: Пляма залишилась (спроба 3)
+[1796126819.292]: clean_stain               [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.292]: clean_stain               [31mFAILURE[0m -> [36mIDLE[0m
+[1796126819.292]: RetryUntilSuccessful      [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.292]: ForceFailure              [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126819.291925732] [bt_orchestrator]: [BT] report_issue -> ціль 'report_issue' ()
+[1796126819.292]: report_issue              [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126819.385664750] [bt_orchestrator]: [BT] report_issue -> SUCCESS: Персонал повідомлено: пляму не вдалося вивести
+[1796126819.386]: report_issue              [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126819.386]: report_issue              [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126819.386]: ForceFailure              [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.386]: RetryUntilSuccessful      [31mFAILURE[0m -> [36mIDLE[0m
+[1796126819.386]: ForceFailure              [31mFAILURE[0m -> [36mIDLE[0m
+[1796126819.386]: stain_handling            [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.386]: stain_handling            [31mFAILURE[0m -> [36mIDLE[0m
+[1796126819.386]: RemoveStains              [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.386]: PrepareBedding            [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126819.386]: RemoveStains              [31mFAILURE[0m -> [36mIDLE[0m
+[1796126819.386]: clean_room                [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126819.386]: clean_room                [31mFAILURE[0m -> [36mIDLE[0m
+[INFO] [1796126819.396158509] [bt_orchestrator]: [BT] Місію завершено зі статусом FAILURE за 0.6 с
+[ros2run]: Process exited with failure 1

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-06",
+  "ros": "Jazzy",
+  "rtest": "0.2.5",
+  "unit_test_cases": 19,
+  "ctest_targets": 4,
+  "colcon_records": 23,
+  "errors": 0,
+  "failures": 0,
+  "serial_and_parallel_passed": true,
+  "runtime_scenarios": 5,
+  "suites": [
+    {
+      "file": "test_battery_monitor.gtest.xml",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "file": "test_filter_death.gtest.xml",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "file": "test_filter_node.gtest.xml",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "file": "test_low_pass_filter.gtest.xml",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Місія прибирання номера. -->
+<root BTCPP_format="4" main_tree_to_execute="CleanRoom">
+
+  
+  <BehaviorTree ID="CleanRoom">
+    <Sequence name="clean_room">
+      <SubTree ID="PrepareBedding"/>
+      <SubTree ID="RemoveStains"/>
+      <ExecuteTask name="replace_linen" task="replace_linen" argument=""/>
+      <SubTree ID="ReplaceBlanket" season="{season}"/>
+    </Sequence>
+  </BehaviorTree>
+
+  
+  <BehaviorTree ID="PrepareBedding">
+    <Fallback name="bedding_complete">
+      <ExecuteTask name="check_bedding" task="check_bedding" argument=""
+                   result_data="{missing_items}"/>
+      <ExecuteTask name="restock_bedding" task="restock_bedding"
+                   argument="{missing_items}"/>
+    </Fallback>
+  </BehaviorTree>
+
+  
+  <BehaviorTree ID="RemoveStains">
+    <Fallback name="stain_handling">
+      <RetryUntilSuccessful num_attempts="3">
+        <ExecuteTask name="clean_stain" task="clean_stain" argument=""/>
+      </RetryUntilSuccessful>
+      <ForceFailure>
+        <ExecuteTask name="report_issue" task="report_issue" argument=""/>
+      </ForceFailure>
+    </Fallback>
+  </BehaviorTree>
+
+  
+  <BehaviorTree ID="ReplaceBlanket">
+    <Switch3 variable="{season}" case_1="winter" case_2="summer" case_3="autumn">
+      <ExecuteTask name="warm_duvet" task="replace_blanket" argument="warm_duvet"/>
+      <ExecuteTask name="light_blanket" task="replace_blanket" argument="light_blanket"/>
+      <ExecuteTask name="autumn_duvet" task="replace_blanket" argument="all_season_duvet"/>
+      <ExecuteTask name="spring_duvet" task="replace_blanket" argument="all_season_duvet"/>
+    </Switch3>
+  </BehaviorTree>
+
+</root>

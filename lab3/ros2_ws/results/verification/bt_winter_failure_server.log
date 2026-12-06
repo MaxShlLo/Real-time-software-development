@@ -1,0 +1,13 @@
+[INFO] [1796126817.972762207] [room_service_executor]: Виконавець навичок запущено (action: /execute_task)
+[INFO] [1796126818.826273076] [room_service_executor]: Отримано ціль: task='check_bedding' argument=''
+[WARN] [1796126818.869095573] [room_service_executor]: [FAILURE] check_bedding: Бракує: pillow
+[INFO] [1796126818.920302653] [room_service_executor]: Отримано ціль: task='restock_bedding' argument='pillow'
+[INFO] [1796126818.963088389] [room_service_executor]: [SUCCESS] restock_bedding: Доставлено з візка: pillow
+[INFO] [1796126819.014150644] [room_service_executor]: Отримано ціль: task='clean_stain' argument=''
+[WARN] [1796126819.056909340] [room_service_executor]: [FAILURE] clean_stain: Пляма залишилась (спроба 1)
+[INFO] [1796126819.108285154] [room_service_executor]: Отримано ціль: task='clean_stain' argument=''
+[WARN] [1796126819.151044720] [room_service_executor]: [FAILURE] clean_stain: Пляма залишилась (спроба 2)
+[INFO] [1796126819.202258125] [room_service_executor]: Отримано ціль: task='clean_stain' argument=''
+[WARN] [1796126819.244789868] [room_service_executor]: [FAILURE] clean_stain: Пляма залишилась (спроба 3)
+[INFO] [1796126819.295868939] [room_service_executor]: Отримано ціль: task='report_issue' argument=''
+[INFO] [1796126819.338278120] [room_service_executor]: [SUCCESS] report_issue: Персонал повідомлено: пляму не вдалося вивести

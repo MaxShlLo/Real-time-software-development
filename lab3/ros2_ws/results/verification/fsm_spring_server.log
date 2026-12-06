@@ -1,0 +1,15 @@
+[INFO] [1796126829.798847502] [room_service_executor]: Виконавець навичок запущено (action: /execute_task)
+[INFO] [1796126830.548192718] [room_service_executor]: Отримано ціль: task='check_bedding' argument=''
+[WARN] [1796126830.590361102] [room_service_executor]: [FAILURE] check_bedding: Бракує: pillow
+[INFO] [1796126830.775006816] [room_service_executor]: Отримано ціль: task='restock_bedding' argument='pillow'
+[INFO] [1796126830.817143920] [room_service_executor]: [SUCCESS] restock_bedding: Доставлено з візка: pillow
+[INFO] [1796126831.021773821] [room_service_executor]: Отримано ціль: task='clean_stain' argument=''
+[WARN] [1796126831.063727578] [room_service_executor]: [FAILURE] clean_stain: Пляма залишилась (спроба 1)
+[INFO] [1796126831.279308705] [room_service_executor]: Отримано ціль: task='clean_stain' argument=''
+[WARN] [1796126831.321489452] [room_service_executor]: [FAILURE] clean_stain: Пляма залишилась (спроба 2)
+[INFO] [1796126831.475744507] [room_service_executor]: Отримано ціль: task='clean_stain' argument=''
+[INFO] [1796126831.518155911] [room_service_executor]: [SUCCESS] clean_stain: Пляму видалено (спроба 3)
+[INFO] [1796126831.723848577] [room_service_executor]: Отримано ціль: task='replace_linen' argument=''
+[INFO] [1796126831.765997133] [room_service_executor]: [SUCCESS] replace_linen: Постільну білизну замінено
+[INFO] [1796126831.982769109] [room_service_executor]: Отримано ціль: task='replace_blanket' argument='all_season_duvet'
+[INFO] [1796126832.024896426] [room_service_executor]: [SUCCESS] replace_blanket: Встановлено: демісезонна ковдра (весна/осінь)

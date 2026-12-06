@@ -1,0 +1,19 @@
+{
+  "passed": [
+    "bt_winter",
+    "bt_summer",
+    "bt_spring",
+    "bt_autumn",
+    "bt_winter_failure",
+    "fsm_winter",
+    "fsm_summer",
+    "fsm_spring",
+    "fsm_autumn",
+    "fsm_winter_failure",
+    "no_delay",
+    "delay",
+    "compensated",
+    "sweep_30_and_plot",
+    "ros2_control_conflict_switch_target"
+  ]
+}

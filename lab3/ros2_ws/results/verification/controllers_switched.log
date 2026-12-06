@@ -1,0 +1,4 @@
+[INFO] [1796126863.192176357] [_ros2cli_3199]: waiting for service /controller_manager/list_controllers to become available...
+p_controller             lab3_control/PPositionController               inactive
+p_controller_compensated lab3_control/PPositionController               active  
+joint_state_broadcaster  joint_state_broadcaster/JointStateBroadcaster  active  

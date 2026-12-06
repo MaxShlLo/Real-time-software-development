@@ -1,0 +1,6 @@
+[INFO] [1796126853.322724179] [_ros2cli_3124]: waiting for service /controller_manager/list_hardware_interfaces to become available...
+command interfaces
+	joint1/velocity [available] [claimed]
+state interfaces
+	joint1/position
+	joint1/velocity

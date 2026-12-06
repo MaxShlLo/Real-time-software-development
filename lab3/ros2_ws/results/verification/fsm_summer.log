@@ -1,0 +1,609 @@
+[INFO] [1796126826.136483502] [SmHotelCleaning]: Creating state machine base: /SmHotelCleaning
+[INFO] [1796126826.138413642] [SmHotelCleaning]: [lab3_hotel_fsm::OrRobot] Creating client object, type:'lab3_hotel_fsm::ClRobotTasks' object tag: 'lab3_hotel_fsm::OrRobot'
+[INFO] [1796126826.152295566] [SmHotelCleaning]: lab3_hotel_fsm::OrRobot Orthogonal is created
+[INFO] [1796126826.152844267] [SmHotelCleaning]: [SmaccStateMachine] Introspecting state machine via typeWalker
+[INFO] [1796126826.153275775] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.154122491] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.154682232] [static]: [states walking] State StCheckBeddingclient behavior count: 1
+[INFO] [1796126826.155096698] [SmHotelCleaning]: State N14lab3_hotel_fsm14StCheckBeddingE Walker has transition list
+[INFO] [1796126826.155460769] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.156302094] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.157106279] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.157776370] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.158707075] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.159092856] [SmHotelCleaning]: State lab3_hotel_fsm::StCheckBedding Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.159800939] [SmHotelCleaning]: State lab3_hotel_fsm::StCheckBedding Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.161325109] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.161779040] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.162204978] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.162759018] [static]: [states walking] State StCleanStainclient behavior count: 1
+[INFO] [1796126826.163172823] [SmHotelCleaning]: State N14lab3_hotel_fsm12StCleanStainE Walker has transition list
+[INFO] [1796126826.163585776] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.164417463] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.165359159] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.166065799] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.166952230] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.167298457] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStain Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.168063467] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStain Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.168950660] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.169353003] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126826.169946027] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126826.170378888] [static]: [states walking] State StReplaceLinenclient behavior count: 1
+[INFO] [1796126826.170724283] [SmHotelCleaning]: State N14lab3_hotel_fsm14StReplaceLinenE Walker has transition list
+[INFO] [1796126826.171102570] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.171824820] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.172636830] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.173455071] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126826.174829117] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126826.175254504] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLinen Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.176409394] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLinen Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.177461569] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.178545615] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.178872765] [SmHotelCleaning]: static OnDefinition: dont exist for lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.179246604] [SmHotelCleaning]: State N14lab3_hotel_fsm15StSelectBlanketE Walker has transition list
+[INFO] [1796126826.179543447] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.180841568] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.181674548] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.182449577] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.183314507] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.183967025] [SmHotelCleaning]: State lab3_hotel_fsm::StSelectBlanket Walker transition: lab3_hotel_fsm::EvWinter
+[INFO] [1796126826.184675097] [SmHotelCleaning]: State lab3_hotel_fsm::StSelectBlanket Walker transition: lab3_hotel_fsm::EvWinter
+[INFO] [1796126826.185513076] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.186004448] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StReplaceWarmDuvet
+[INFO] [1796126826.186421689] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StReplaceWarmDuvet
+[INFO] [1796126826.186825104] [static]: [states walking] State StReplaceWarmDuvetclient behavior count: 1
+[INFO] [1796126826.187233268] [SmHotelCleaning]: State N14lab3_hotel_fsm18StReplaceWarmDuvetE Walker has transition list
+[INFO] [1796126826.187708990] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.188616071] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.189529242] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.190268484] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceWarmDuvet
+[INFO] [1796126826.191536358] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceWarmDuvet
+[INFO] [1796126826.193897907] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceWarmDuvet Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.195979484] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceWarmDuvet Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.197034555] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.197434483] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StMissionComplete
+[INFO] [1796126826.197883414] [SmHotelCleaning]: static OnDefinition: dont exist for lab3_hotel_fsm::StMissionComplete
+[INFO] [1796126826.198359697] [SmHotelCleaning]: State N14lab3_hotel_fsm17StMissionCompleteE Walker has transition list
+[INFO] [1796126826.198789382] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm17StMissionCompleteE
+[INFO] [1796126826.199524667] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm17StMissionCompleteE
+[INFO] [1796126826.200746754] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.201406645] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.202330507] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.203036165] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.203870518] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceWarmDuvet
+[INFO] [1796126826.205105880] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceWarmDuvet
+[INFO] [1796126826.205977974] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceWarmDuvet Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.206851060] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceWarmDuvet Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.208130270] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.208698984] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StMissionFailed
+[INFO] [1796126826.209130693] [SmHotelCleaning]: static OnDefinition: dont exist for lab3_hotel_fsm::StMissionFailed
+[INFO] [1796126826.209673562] [SmHotelCleaning]: State N14lab3_hotel_fsm15StMissionFailedE Walker has transition list
+[INFO] [1796126826.211548648] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm15StMissionFailedE
+[INFO] [1796126826.212481296] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm15StMissionFailedE
+[INFO] [1796126826.213240676] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.214160250] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.214894663] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm18StReplaceWarmDuvetE
+[INFO] [1796126826.215767238] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.216627629] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.217401577] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.218154475] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.218816720] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.219631125] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.220696946] [SmHotelCleaning]: State lab3_hotel_fsm::StSelectBlanket Walker transition: lab3_hotel_fsm::EvSummer
+[INFO] [1796126826.221481263] [SmHotelCleaning]: State lab3_hotel_fsm::StSelectBlanket Walker transition: lab3_hotel_fsm::EvSummer
+[INFO] [1796126826.222252205] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.222654698] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126826.223038656] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126826.224171785] [static]: [states walking] State StReplaceLightBlanketclient behavior count: 1
+[INFO] [1796126826.224612300] [SmHotelCleaning]: State N14lab3_hotel_fsm21StReplaceLightBlanketE Walker has transition list
+[INFO] [1796126826.225135958] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.225873372] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.226555686] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.227190189] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126826.227707069] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126826.228656039] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLightBlanket Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.229443542] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLightBlanket Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.230048990] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.230377132] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.231060749] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.231928654] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.232889707] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.233680056] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126826.234129318] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126826.234994398] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLightBlanket Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.236311265] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLightBlanket Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.237159624] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.237583768] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.238431125] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.239347653] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm21StReplaceLightBlanketE
+[INFO] [1796126826.240307524] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.241025465] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.241739910] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.242373361] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.242985371] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.243933409] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126826.244797498] [SmHotelCleaning]: State lab3_hotel_fsm::StSelectBlanket Walker transition: lab3_hotel_fsm::EvSpringAutumn
+[INFO] [1796126826.245558521] [SmHotelCleaning]: State lab3_hotel_fsm::StSelectBlanket Walker transition: lab3_hotel_fsm::EvSpringAutumn
+[INFO] [1796126826.246212752] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.246531596] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StReplaceAllSeasonDuvet
+[INFO] [1796126826.246875538] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StReplaceAllSeasonDuvet
+[INFO] [1796126826.247245640] [static]: [states walking] State StReplaceAllSeasonDuvetclient behavior count: 1
+[INFO] [1796126826.247559004] [SmHotelCleaning]: State N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE Walker has transition list
+[INFO] [1796126826.247846590] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.248481694] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.249178125] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.249968784] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceAllSeasonDuvet
+[INFO] [1796126826.250705892] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceAllSeasonDuvet
+[INFO] [1796126826.251312432] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceAllSeasonDuvet Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.251991380] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceAllSeasonDuvet Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.252867210] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.253307646] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.254189798] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.254991819] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.256048724] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.257062736] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceAllSeasonDuvet
+[INFO] [1796126826.257805475] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceAllSeasonDuvet
+[INFO] [1796126826.258469183] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceAllSeasonDuvet Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.259334645] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceAllSeasonDuvet Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.260076241] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.260439279] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.261078612] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.261728594] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm23StReplaceAllSeasonDuvetE
+[INFO] [1796126826.262551575] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.263518959] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.264374442] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm15StSelectBlanketE
+[INFO] [1796126826.265271633] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.266030262] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.266722875] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.267342400] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.268123972] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126826.268511407] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126826.268845761] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLinen Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.269719338] [SmHotelCleaning]: State lab3_hotel_fsm::StReplaceLinen Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.270419816] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.270806118] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.271990554] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.272827090] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm14StReplaceLinenE
+[INFO] [1796126826.273464930] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.274288342] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.274948924] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.275614556] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.276537186] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.277570265] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.277950546] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStain Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.278792803] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStain Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.279666230] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.280724236] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126826.281074230] [SmHotelCleaning]: static OnDefinition: dont exist for lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126826.282060790] [SmHotelCleaning]: State N14lab3_hotel_fsm17StCleanStainRetryE Walker has transition list
+[INFO] [1796126826.282438767] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.283175574] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.283981383] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.284841574] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126826.286417362] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126826.287355872] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStainRetry Walker transition: smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry>
+[INFO] [1796126826.288056380] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStainRetry Walker transition: smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry>
+[INFO] [1796126826.288704118] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::CONTINUELOOP
+[INFO] [1796126826.289048090] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.289789186] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.290597559] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.291201294] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.291922411] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126826.292914583] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126826.293537414] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStainRetry Walker transition: smacc2::default_events::EvLoopEnd<lab3_hotel_fsm::StCleanStainRetry>
+[INFO] [1796126826.294244294] [SmHotelCleaning]: State lab3_hotel_fsm::StCleanStainRetry Walker transition: smacc2::default_events::EvLoopEnd<lab3_hotel_fsm::StCleanStainRetry>
+[INFO] [1796126826.294896581] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ENDLOOP
+[INFO] [1796126826.295225775] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StReportIssue
+[INFO] [1796126826.295537677] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StReportIssue
+[INFO] [1796126826.295902859] [static]: [states walking] State StReportIssueclient behavior count: 1
+[INFO] [1796126826.296210483] [SmHotelCleaning]: State N14lab3_hotel_fsm13StReportIssueE Walker has transition list
+[INFO] [1796126826.296614389] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.297371835] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.298119333] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.298756701] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReportIssue
+[INFO] [1796126826.299658992] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReportIssue
+[INFO] [1796126826.299964231] [SmHotelCleaning]: State lab3_hotel_fsm::StReportIssue Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.300612129] [SmHotelCleaning]: State lab3_hotel_fsm::StReportIssue Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.301310694] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.301644457] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.302852958] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.305541446] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.306592860] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.308009316] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StReportIssue
+[INFO] [1796126826.308481862] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StReportIssue
+[INFO] [1796126826.308956432] [SmHotelCleaning]: State lab3_hotel_fsm::StReportIssue Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.309739918] [SmHotelCleaning]: State lab3_hotel_fsm::StReportIssue Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.310400711] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.310807482] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.311729851] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.312386376] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm13StReportIssueE
+[INFO] [1796126826.313060495] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.313834512] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.314537285] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm17StCleanStainRetryE
+[INFO] [1796126826.315173992] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.315982315] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.316895838] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm12StCleanStainE
+[INFO] [1796126826.317519651] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.319064911] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.320092940] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.320866617] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.321694277] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.322885897] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.323343985] [SmHotelCleaning]: State lab3_hotel_fsm::StCheckBedding Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.323996102] [SmHotelCleaning]: State lab3_hotel_fsm::StCheckBedding Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.324841275] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.325369376] [SmHotelCleaning]: Creating State Info: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.325869685] [SmHotelCleaning]: EXECUTING ONDEFINITION: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.326481164] [static]: [states walking] State StRestockBeddingclient behavior count: 1
+[INFO] [1796126826.326924164] [SmHotelCleaning]: State N14lab3_hotel_fsm16StRestockBeddingE Walker has transition list
+[INFO] [1796126826.327304876] [SmHotelCleaning]: [DIAG] About to call boost::mpl::for_each for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.328054518] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.328817314] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.329520648] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.329872796] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.330554078] [SmHotelCleaning]: State lab3_hotel_fsm::StRestockBedding Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.331407747] [SmHotelCleaning]: State lab3_hotel_fsm::StRestockBedding Walker transition: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.332333121] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::SUCCESS
+[INFO] [1796126826.332821437] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.334163132] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.335101992] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] called for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.336545159] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] called for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.337971734] [SmHotelCleaning]: [DIAG] processTransition START for state lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.338597501] [SmHotelCleaning]: [DIAG] processTransition got TypeInfo for state lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.340027582] [SmHotelCleaning]: State lab3_hotel_fsm::StRestockBedding Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.341105176] [SmHotelCleaning]: State lab3_hotel_fsm::StRestockBedding Walker transition: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.342035621] [SmHotelCleaning]: Transition tag: smacc2::default_transition_tags::ABORT
+[INFO] [1796126826.342453843] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.343257047] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.344050070] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm16StRestockBeddingE
+[INFO] [1796126826.344920120] [SmHotelCleaning]: [DIAG] processTransitions [single/leaf] completed for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.345987224] [SmHotelCleaning]: [DIAG] AddTransition::operator() [generic] completed for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.346829481] [SmHotelCleaning]: [DIAG] Completed boost::mpl::for_each for state N14lab3_hotel_fsm14StCheckBeddingE
+[INFO] [1796126826.347704380] [SmHotelCleaning]: [SmaccStateMachine] initiate_impl
+[WARN] [1796126826.348177868] [SmHotelCleaning]: State machine base creation: SmHotelCleaning
+[INFO] [1796126826.357354520] [SmHotelCleaning]: [SignalDetector] ROS initialization complete, enabling polling loop
+[INFO] [1796126826.357875347] [SmHotelCleaning]: [SmaccStateMachine] Initializing ROS communication mechanisms
+[INFO] [1796126826.358304762] [SmHotelCleaning]: [SmaccStateMachine] Initializing state machine
+[INFO] [1796126826.358683850] [StCheckBedding]: [lab3_hotel_fsm::StCheckBedding] Creating state 
+[INFO] [1796126826.359151587] [StCheckBedding]: [lab3_hotel_fsm::StCheckBedding] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126826.360056874] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StCheckBedding.
+[INFO] [1796126826.360869485] [StCheckBedding]: [lab3_hotel_fsm::StCheckBedding] Configuring orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126826.361722563] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] Adding client behavior: lab3_hotel_fsm::CbExecuteTask.
+[INFO] [1796126826.362519344] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] runtimeConfigure(), current behavior: lab3_hotel_fsm::CbExecuteTask.
+[WARN] [1796126826.363264918] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.363664946] [StCheckBedding]: [FSM] >>> StCheckBedding
+[INFO] [1796126826.364144716] [SmHotelCleaning]: [lab3_hotel_fsm::StCheckBedding] State OnEntry code finished.
+[INFO] [1796126826.364614817] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.365273627] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread started
+[WARN] [1796126826.365723780] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.365758586] [SmHotelCleaning]: Waiting for action server 'smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>' of type: lab3_interfaces::action::ExecuteTask
+[INFO] [1796126826.367119567] [SmHotelCleaning]: [FSM] Ціль виконавцю: task='check_bedding' argument=''
+[INFO] [1796126826.367558209] [SmHotelCleaning]: [StateMachine] Life-time constrained SMACC signal subscription created. Subscriber is lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.368446313] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] client ready clients: 3
+[INFO] [1796126826.369369323] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Waiting it is ready? 1
+[INFO] [1796126826.370252158] [SmHotelCleaning]: smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>: async send goal.
+[INFO] [1796126826.371203431] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Action request 
+[INFO] [1796126826.371938075] [SmHotelCleaning]: Event: smacc2::EvCbFinished<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.372744965] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread finished
+[WARN] [1796126826.399120531] [SmHotelCleaning]: Signal Detector frequency (ros param signal_detector_loop_freq): 20.000000
+[INFO] [1796126826.399921830] [SmHotelCleaning]: [SignalDetector] Loop rate hz:20
+[INFO] [1796126826.400437628] [SmHotelCleaning]: [SignalDetector] Running in single-threaded mode.
+[INFO] [1796126826.400966171] [SmHotelCleaning]: [SignalDetector] Heartbeat
+[INFO] [1796126826.551356185] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action result callback, getting shared future
+[INFO] [1796126826.552605153] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action client Result goal id: 8b20daf7-2f98-8d93-02f5-8490f7cf443b
+[INFO] [1796126826.553448082] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Result CB calling user callback:smacc2::SmaccSignal<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&), boost::signals2::optional_last_value<void>, int, std::less<int>, boost::function<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::function<void (boost::signals2::connection const&, rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::signals2::mutex>
+[WARN] [1796126826.556062219] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.556474381] [SmHotelCleaning]: [FSM] check_bedding -> FAILURE: Бракує: pillow
+[INFO] [1796126826.556895509] [SmHotelCleaning]: Event: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.557912818] [StCheckBedding]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>, lab3_hotel_fsm::StRestockBedding, smacc2::default_transition_tags::ABORT, boost::statechart::detail::no_context<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >, &boost::statechart::detail::no_context<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >::no_function>
+[WARN] [1796126826.559740434] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.560220074] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126826.560881327] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnExit, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.561868489] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - join async onEntry thread
+[INFO] [1796126826.562296742] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - Creating asynchronous onExit thread
+[WARN] [1796126826.562809794] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.563252434] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[INFO] [1796126826.562820044] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onExit done.
+[INFO] [1796126826.564217554] [SmHotelCleaning]: [SmaccSignal] Object signal disconnecting 126037698961168
+[WARN] [1796126826.564792755] [SmHotelCleaning]: [smacc2::ISmaccClientBehavior] Client behavior deallocated
+[WARN] [1796126826.565148229] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StCheckBedding
+[INFO] [1796126826.565700115] [StRestockBedding]: [lab3_hotel_fsm::StRestockBedding] Creating state 
+[INFO] [1796126826.566142995] [StRestockBedding]: [lab3_hotel_fsm::StRestockBedding] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126826.566936660] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StRestockBedding.
+[INFO] [1796126826.567615378] [StRestockBedding]: [lab3_hotel_fsm::StRestockBedding] Configuring orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126826.568912697] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] Adding client behavior: lab3_hotel_fsm::CbExecuteTask.
+[INFO] [1796126826.569632963] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] runtimeConfigure(), current behavior: lab3_hotel_fsm::CbExecuteTask.
+[WARN] [1796126826.570326719] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.570709254] [StRestockBedding]: [FSM] >>> StRestockBedding
+[INFO] [1796126826.571058997] [SmHotelCleaning]: [lab3_hotel_fsm::StRestockBedding] State OnEntry code finished.
+[INFO] [1796126826.571472050] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.572282738] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread started
+[WARN] [1796126826.572832621] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.572839263] [SmHotelCleaning]: Waiting for action server 'smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>' of type: lab3_interfaces::action::ExecuteTask
+[INFO] [1796126826.574089294] [SmHotelCleaning]: [FSM] Ціль виконавцю: task='restock_bedding' argument='pillow'
+[INFO] [1796126826.574429860] [SmHotelCleaning]: [StateMachine] Life-time constrained SMACC signal subscription created. Subscriber is lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.575495891] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] client ready clients: 3
+[INFO] [1796126826.576270590] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Waiting it is ready? 1
+[INFO] [1796126826.577021604] [SmHotelCleaning]: smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>: async send goal.
+[INFO] [1796126826.577985773] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Action request 
+[INFO] [1796126826.578868136] [SmHotelCleaning]: Event: smacc2::EvCbFinished<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.579723167] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread finished
+[INFO] [1796126826.801389843] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action result callback, getting shared future
+[INFO] [1796126826.802973586] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action client Result goal id: 65b9312c-6b20-8d54-b707-a536eb7b257e
+[INFO] [1796126826.804083877] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Result CB calling user callback:smacc2::SmaccSignal<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&), boost::signals2::optional_last_value<void>, int, std::less<int>, boost::function<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::function<void (boost::signals2::connection const&, rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::signals2::mutex>
+[WARN] [1796126826.806314091] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.806772420] [SmHotelCleaning]: [FSM] restock_bedding -> SUCCESS: Доставлено з візка: pillow
+[INFO] [1796126826.807176496] [SmHotelCleaning]: Event: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.808385519] [StRestockBedding]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>, lab3_hotel_fsm::StCleanStain, smacc2::default_transition_tags::SUCCESS, boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >, &boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >::no_function>
+[WARN] [1796126826.810403095] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.810894487] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126826.811525263] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnExit, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.812478610] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - join async onEntry thread
+[INFO] [1796126826.813140416] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - Creating asynchronous onExit thread
+[WARN] [1796126826.813760341] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.814165089] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[INFO] [1796126826.813796510] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onExit done.
+[INFO] [1796126826.815008418] [SmHotelCleaning]: [SmaccSignal] Object signal disconnecting 126037698961168
+[WARN] [1796126826.815400582] [SmHotelCleaning]: [smacc2::ISmaccClientBehavior] Client behavior deallocated
+[WARN] [1796126826.815753802] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StRestockBedding
+[INFO] [1796126826.816148801] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Creating state 
+[INFO] [1796126826.816682903] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126826.817034100] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StCleanStain.
+[INFO] [1796126826.817382300] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Configuring orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126826.817842272] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] Adding client behavior: lab3_hotel_fsm::CbExecuteTask.
+[INFO] [1796126826.818964760] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] runtimeConfigure(), current behavior: lab3_hotel_fsm::CbExecuteTask.
+[WARN] [1796126826.820133336] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[WARN] [1796126826.820736249] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.821396402] [StCleanStain]: [FSM] >>> StCleanStain (спроба 1)
+[INFO] [1796126826.822063927] [SmHotelCleaning]: [lab3_hotel_fsm::StCleanStain] State OnEntry code finished.
+[INFO] [1796126826.822469867] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.823212606] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread started
+[INFO] [1796126826.823715970] [SmHotelCleaning]: Waiting for action server 'smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>' of type: lab3_interfaces::action::ExecuteTask
+[WARN] [1796126826.823998811] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126826.824715115] [SmHotelCleaning]: [FSM] Ціль виконавцю: task='clean_stain' argument=''
+[INFO] [1796126826.825839688] [SmHotelCleaning]: [StateMachine] Life-time constrained SMACC signal subscription created. Subscriber is lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126826.826721510] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] client ready clients: 3
+[INFO] [1796126826.827742245] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Waiting it is ready? 1
+[INFO] [1796126826.828964723] [SmHotelCleaning]: smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>: async send goal.
+[INFO] [1796126826.829956023] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Action request 
+[INFO] [1796126826.830770398] [SmHotelCleaning]: Event: smacc2::EvCbFinished<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126826.831593138] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread finished
+[INFO] [1796126827.051391553] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action result callback, getting shared future
+[INFO] [1796126827.053101124] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action client Result goal id: adfa807d-5de3-7d31-d353-f8318a638e48
+[INFO] [1796126827.054206831] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Result CB calling user callback:smacc2::SmaccSignal<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&), boost::signals2::optional_last_value<void>, int, std::less<int>, boost::function<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::function<void (boost::signals2::connection const&, rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::signals2::mutex>
+[WARN] [1796126827.056209379] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.056717923] [SmHotelCleaning]: [FSM] clean_stain -> FAILURE: Пляма залишилась (спроба 1)
+[INFO] [1796126827.057183235] [SmHotelCleaning]: Event: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.058217307] [StCleanStain]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>, lab3_hotel_fsm::StCleanStainRetry, smacc2::default_transition_tags::ABORT, boost::statechart::detail::no_context<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >, &boost::statechart::detail::no_context<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >::no_function>
+[WARN] [1796126827.059982514] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.060527928] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.060988030] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnExit, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.061860194] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - join async onEntry thread
+[INFO] [1796126827.062310899] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - Creating asynchronous onExit thread
+[WARN] [1796126827.062883214] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.063330894] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[INFO] [1796126827.062918371] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onExit done.
+[INFO] [1796126827.064290643] [SmHotelCleaning]: [SmaccSignal] Object signal disconnecting 126037698961168
+[WARN] [1796126827.064821089] [SmHotelCleaning]: [smacc2::ISmaccClientBehavior] Client behavior deallocated
+[WARN] [1796126827.065282825] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.066249989] [StCleanStainRetry]: [lab3_hotel_fsm::StCleanStainRetry] Creating state 
+[INFO] [1796126827.066709230] [StCleanStainRetry]: [lab3_hotel_fsm::StCleanStainRetry] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.067369402] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StCleanStainRetry.
+[WARN] [1796126827.068493388] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.069080617] [StCleanStainRetry]: [FSM] >>> StCleanStainRetry: використано 1 з 3 спроб
+[INFO] [1796126827.069650527] [SmHotelCleaning]: Event: smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry>
+[INFO] [1796126827.070734723] [StCleanStainRetry]: [lab3_hotel_fsm::StCleanStainRetry] POST THROW CONDITION
+[INFO] [1796126827.071371441] [SmHotelCleaning]: [lab3_hotel_fsm::StCleanStainRetry] State OnEntry code finished.
+[INFO] [1796126827.071827686] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry -> empty orthogonal (no client behavior).
+[WARN] [1796126827.072737721] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.073583666] [StCleanStainRetry]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry>, lab3_hotel_fsm::StCleanStain, smacc2::default_transition_tags::CONTINUELOOP, boost::statechart::detail::no_context<smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry> >, &boost::statechart::detail::no_context<smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry> >::no_function>
+[WARN] [1796126827.075738462] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.076222109] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.076713080] [SmHotelCleaning]: [Orthogonal lab3_hotel_fsm::OrRobot] OnExit().
+[WARN] [1796126827.077159046] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.077583321] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[WARN] [1796126827.078013106] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.078378639] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Creating state 
+[INFO] [1796126827.078796912] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.079145873] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StCleanStain.
+[INFO] [1796126827.079495817] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Configuring orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.079874235] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] Adding client behavior: lab3_hotel_fsm::CbExecuteTask.
+[INFO] [1796126827.080838142] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] runtimeConfigure(), current behavior: lab3_hotel_fsm::CbExecuteTask.
+[WARN] [1796126827.081641766] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[WARN] [1796126827.082200166] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.082606666] [StCleanStain]: [FSM] >>> StCleanStain (спроба 2)
+[INFO] [1796126827.082989542] [SmHotelCleaning]: [lab3_hotel_fsm::StCleanStain] State OnEntry code finished.
+[INFO] [1796126827.083333955] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.084107913] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread started
+[WARN] [1796126827.084574177] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.084624953] [SmHotelCleaning]: Waiting for action server 'smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>' of type: lab3_interfaces::action::ExecuteTask
+[INFO] [1796126827.085705072] [SmHotelCleaning]: [FSM] Ціль виконавцю: task='clean_stain' argument=''
+[INFO] [1796126827.086126340] [SmHotelCleaning]: [StateMachine] Life-time constrained SMACC signal subscription created. Subscriber is lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.087044121] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] client ready clients: 3
+[INFO] [1796126827.088061310] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Waiting it is ready? 1
+[INFO] [1796126827.089018665] [SmHotelCleaning]: smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>: async send goal.
+[INFO] [1796126827.090094525] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Action request 
+[INFO] [1796126827.091276226] [SmHotelCleaning]: Event: smacc2::EvCbFinished<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.092756633] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread finished
+[INFO] [1796126827.251319086] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action result callback, getting shared future
+[INFO] [1796126827.252608581] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action client Result goal id: 93043a65-580f-130e-c4a7-1176ac01106b
+[INFO] [1796126827.253390865] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Result CB calling user callback:smacc2::SmaccSignal<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&), boost::signals2::optional_last_value<void>, int, std::less<int>, boost::function<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::function<void (boost::signals2::connection const&, rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::signals2::mutex>
+[WARN] [1796126827.255475448] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.256054406] [SmHotelCleaning]: [FSM] clean_stain -> FAILURE: Пляма залишилась (спроба 2)
+[INFO] [1796126827.256604489] [SmHotelCleaning]: Event: smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.257744681] [StCleanStain]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>, lab3_hotel_fsm::StCleanStainRetry, smacc2::default_transition_tags::ABORT, boost::statechart::detail::no_context<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >, &boost::statechart::detail::no_context<smacc2::EvCbFailure<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >::no_function>
+[WARN] [1796126827.259545236] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.259897944] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.260295298] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnExit, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.261050680] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - join async onEntry thread
+[INFO] [1796126827.261408078] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - Creating asynchronous onExit thread
+[WARN] [1796126827.262049705] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.262825616] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[INFO] [1796126827.262212724] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onExit done.
+[INFO] [1796126827.263763514] [SmHotelCleaning]: [SmaccSignal] Object signal disconnecting 126037698961168
+[WARN] [1796126827.264189933] [SmHotelCleaning]: [smacc2::ISmaccClientBehavior] Client behavior deallocated
+[WARN] [1796126827.264590483] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.265057208] [StCleanStainRetry]: [lab3_hotel_fsm::StCleanStainRetry] Creating state 
+[INFO] [1796126827.265611730] [StCleanStainRetry]: [lab3_hotel_fsm::StCleanStainRetry] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.266412618] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StCleanStainRetry.
+[WARN] [1796126827.267129497] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.267506773] [StCleanStainRetry]: [FSM] >>> StCleanStainRetry: використано 2 з 3 спроб
+[INFO] [1796126827.267881864] [SmHotelCleaning]: Event: smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry>
+[INFO] [1796126827.268700617] [StCleanStainRetry]: [lab3_hotel_fsm::StCleanStainRetry] POST THROW CONDITION
+[INFO] [1796126827.269131283] [SmHotelCleaning]: [lab3_hotel_fsm::StCleanStainRetry] State OnEntry code finished.
+[INFO] [1796126827.269823426] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry -> empty orthogonal (no client behavior).
+[WARN] [1796126827.270728893] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.271195538] [StCleanStainRetry]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry>, lab3_hotel_fsm::StCleanStain, smacc2::default_transition_tags::CONTINUELOOP, boost::statechart::detail::no_context<smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry> >, &boost::statechart::detail::no_context<smacc2::default_events::EvLoopContinue<lab3_hotel_fsm::StCleanStainRetry> >::no_function>
+[WARN] [1796126827.272729517] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.273128794] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.273522501] [SmHotelCleaning]: [Orthogonal lab3_hotel_fsm::OrRobot] OnExit().
+[WARN] [1796126827.273898714] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.274263406] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[WARN] [1796126827.274683963] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StCleanStainRetry
+[INFO] [1796126827.275191255] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Creating state 
+[INFO] [1796126827.275705390] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.276266153] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StCleanStain.
+[INFO] [1796126827.276871732] [StCleanStain]: [lab3_hotel_fsm::StCleanStain] Configuring orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.277429850] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] Adding client behavior: lab3_hotel_fsm::CbExecuteTask.
+[INFO] [1796126827.278871594] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] runtimeConfigure(), current behavior: lab3_hotel_fsm::CbExecuteTask.
+[WARN] [1796126827.280219881] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[WARN] [1796126827.280752511] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.281203666] [StCleanStain]: [FSM] >>> StCleanStain (спроба 3)
+[INFO] [1796126827.281627701] [SmHotelCleaning]: [lab3_hotel_fsm::StCleanStain] State OnEntry code finished.
+[INFO] [1796126827.282108442] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.282974665] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread started
+[WARN] [1796126827.283652170] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.283689711] [SmHotelCleaning]: Waiting for action server 'smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>' of type: lab3_interfaces::action::ExecuteTask
+[INFO] [1796126827.284909534] [SmHotelCleaning]: [FSM] Ціль виконавцю: task='clean_stain' argument=''
+[INFO] [1796126827.285362643] [SmHotelCleaning]: [StateMachine] Life-time constrained SMACC signal subscription created. Subscriber is lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.286185924] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] client ready clients: 3
+[INFO] [1796126827.287064290] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Waiting it is ready? 1
+[INFO] [1796126827.288359436] [SmHotelCleaning]: smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>: async send goal.
+[INFO] [1796126827.289391393] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Action request 
+[INFO] [1796126827.290532306] [SmHotelCleaning]: Event: smacc2::EvCbFinished<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.291488069] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread finished
+[INFO] [1796126827.451388819] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action result callback, getting shared future
+[INFO] [1796126827.452658657] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action client Result goal id: 60cc07ec-a9cf-3e02-dc8b-fc90891ff57e
+[INFO] [1796126827.453511434] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Result CB calling user callback:smacc2::SmaccSignal<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&), boost::signals2::optional_last_value<void>, int, std::less<int>, boost::function<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::function<void (boost::signals2::connection const&, rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::signals2::mutex>
+[WARN] [1796126827.455542826] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.456049176] [SmHotelCleaning]: [FSM] clean_stain -> SUCCESS: Пляму видалено (спроба 3)
+[INFO] [1796126827.456576226] [SmHotelCleaning]: Event: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.458041194] [StCleanStain]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>, lab3_hotel_fsm::StReplaceLinen, smacc2::default_transition_tags::SUCCESS, boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >, &boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >::no_function>
+[WARN] [1796126827.459915668] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.460479888] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.460946633] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnExit, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.461790203] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - join async onEntry thread
+[INFO] [1796126827.462342000] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - Creating asynchronous onExit thread
+[WARN] [1796126827.462917882] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.463300527] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[INFO] [1796126827.462952948] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onExit done.
+[INFO] [1796126827.464920569] [SmHotelCleaning]: [SmaccSignal] Object signal disconnecting 126037698961168
+[WARN] [1796126827.465603955] [SmHotelCleaning]: [smacc2::ISmaccClientBehavior] Client behavior deallocated
+[WARN] [1796126827.466313210] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StCleanStain
+[INFO] [1796126827.466802538] [StReplaceLinen]: [lab3_hotel_fsm::StReplaceLinen] Creating state 
+[INFO] [1796126827.467330630] [StReplaceLinen]: [lab3_hotel_fsm::StReplaceLinen] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.468371403] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StReplaceLinen.
+[INFO] [1796126827.469270097] [StReplaceLinen]: [lab3_hotel_fsm::StReplaceLinen] Configuring orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.470076897] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] Adding client behavior: lab3_hotel_fsm::CbExecuteTask.
+[INFO] [1796126827.471127910] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] runtimeConfigure(), current behavior: lab3_hotel_fsm::CbExecuteTask.
+[WARN] [1796126827.472076319] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126827.472523186] [StReplaceLinen]: [FSM] >>> StReplaceLinen
+[INFO] [1796126827.472900862] [SmHotelCleaning]: [lab3_hotel_fsm::StReplaceLinen] State OnEntry code finished.
+[INFO] [1796126827.473253531] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.473968427] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread started
+[WARN] [1796126827.474438829] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126827.474458867] [SmHotelCleaning]: Waiting for action server 'smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>' of type: lab3_interfaces::action::ExecuteTask
+[INFO] [1796126827.475694991] [SmHotelCleaning]: [FSM] Ціль виконавцю: task='replace_linen' argument=''
+[INFO] [1796126827.476074190] [SmHotelCleaning]: [StateMachine] Life-time constrained SMACC signal subscription created. Subscriber is lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.476927208] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] client ready clients: 3
+[INFO] [1796126827.477669866] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Waiting it is ready? 1
+[INFO] [1796126827.478603326] [SmHotelCleaning]: smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>: async send goal.
+[INFO] [1796126827.480163104] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Action request 
+[INFO] [1796126827.481447239] [SmHotelCleaning]: Event: smacc2::EvCbFinished<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.482435864] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread finished
+[INFO] [1796126827.701194486] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action result callback, getting shared future
+[INFO] [1796126827.702926200] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action client Result goal id: adce0b81-365b-7742-40e1-6a46182ebfc3
+[INFO] [1796126827.703828581] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Result CB calling user callback:smacc2::SmaccSignal<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&), boost::signals2::optional_last_value<void>, int, std::less<int>, boost::function<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::function<void (boost::signals2::connection const&, rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::signals2::mutex>
+[WARN] [1796126827.705934785] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126827.706354521] [SmHotelCleaning]: [FSM] replace_linen -> SUCCESS: Постільну білизну замінено
+[INFO] [1796126827.707307579] [SmHotelCleaning]: Event: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.708195322] [StReplaceLinen]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>, lab3_hotel_fsm::StSelectBlanket, smacc2::default_transition_tags::SUCCESS, boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >, &boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >::no_function>
+[WARN] [1796126827.709763837] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126827.710132716] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.710470597] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnExit, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.711115580] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - join async onEntry thread
+[INFO] [1796126827.711490241] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - Creating asynchronous onExit thread
+[WARN] [1796126827.711917290] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126827.712314483] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[INFO] [1796126827.711948299] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onExit done.
+[INFO] [1796126827.713303849] [SmHotelCleaning]: [SmaccSignal] Object signal disconnecting 126037698961168
+[WARN] [1796126827.713679321] [SmHotelCleaning]: [smacc2::ISmaccClientBehavior] Client behavior deallocated
+[WARN] [1796126827.714094469] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StReplaceLinen
+[INFO] [1796126827.714547978] [StSelectBlanket]: [lab3_hotel_fsm::StSelectBlanket] Creating state 
+[INFO] [1796126827.714968316] [StSelectBlanket]: [lab3_hotel_fsm::StSelectBlanket] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.715670297] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StSelectBlanket.
+[WARN] [1796126827.716643723] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126827.717093426] [StSelectBlanket]: [FSM] >>> StSelectBlanket: сезон 'summer'
+[INFO] [1796126827.717521297] [SmHotelCleaning]: Event: lab3_hotel_fsm::EvSummer
+[INFO] [1796126827.718207889] [SmHotelCleaning]: [lab3_hotel_fsm::StSelectBlanket] State OnEntry code finished.
+[INFO] [1796126827.718692098] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry -> empty orthogonal (no client behavior).
+[WARN] [1796126827.720071673] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126827.721068113] [StSelectBlanket]: TRANSITION RULE TRIGGERED: smacc2::Transition<lab3_hotel_fsm::EvSummer, lab3_hotel_fsm::StReplaceLightBlanket, smacc2::default_transition_tags::SUCCESS, boost::statechart::detail::no_context<lab3_hotel_fsm::EvSummer>, &boost::statechart::detail::no_context<lab3_hotel_fsm::EvSummer>::no_function>
+[WARN] [1796126827.722423333] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126827.722849911] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.723314482] [SmHotelCleaning]: [Orthogonal lab3_hotel_fsm::OrRobot] OnExit().
+[WARN] [1796126827.723700013] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126827.724093219] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[WARN] [1796126827.724610520] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StSelectBlanket
+[INFO] [1796126827.725798662] [StReplaceLightBlanket]: [lab3_hotel_fsm::StReplaceLightBlanket] Creating state 
+[INFO] [1796126827.726678341] [StReplaceLightBlanket]: [lab3_hotel_fsm::StReplaceLightBlanket] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.727484109] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StReplaceLightBlanket.
+[INFO] [1796126827.729025131] [StReplaceLightBlanket]: [lab3_hotel_fsm::StReplaceLightBlanket] Configuring orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.729892496] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] Adding client behavior: lab3_hotel_fsm::CbExecuteTask.
+[INFO] [1796126827.730743109] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] runtimeConfigure(), current behavior: lab3_hotel_fsm::CbExecuteTask.
+[WARN] [1796126827.731497490] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126827.731922977] [StReplaceLightBlanket]: [FSM] >>> StReplaceLightBlanket
+[INFO] [1796126827.732308387] [SmHotelCleaning]: [lab3_hotel_fsm::StReplaceLightBlanket] State OnEntry code finished.
+[INFO] [1796126827.732731800] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.733595468] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread started
+[WARN] [1796126827.734089394] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126827.734110925] [SmHotelCleaning]: Waiting for action server 'smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>' of type: lab3_interfaces::action::ExecuteTask
+[INFO] [1796126827.735607654] [SmHotelCleaning]: [FSM] Ціль виконавцю: task='replace_blanket' argument='light_blanket'
+[INFO] [1796126827.736418211] [SmHotelCleaning]: [StateMachine] Life-time constrained SMACC signal subscription created. Subscriber is lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.737458674] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] client ready clients: 3
+[INFO] [1796126827.738532189] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Waiting it is ready? 1
+[INFO] [1796126827.741009277] [SmHotelCleaning]: smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>: async send goal.
+[INFO] [1796126827.742845789] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>] Action request 
+[INFO] [1796126827.744762674] [SmHotelCleaning]: Event: smacc2::EvCbFinished<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.746066978] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onEntry thread finished
+[INFO] [1796126827.901542217] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action result callback, getting shared future
+[INFO] [1796126827.902817224] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Action client Result goal id: 60954c3d-11a4-56ad-b054-67dfb122ed43
+[INFO] [1796126827.903868567] [SmHotelCleaning]: [smacc2::ClientHandler<lab3_hotel_fsm::OrRobot, lab3_hotel_fsm::ClRobotTasks>]  Result CB calling user callback:smacc2::SmaccSignal<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&), boost::signals2::optional_last_value<void>, int, std::less<int>, boost::function<void (rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::function<void (boost::signals2::connection const&, rclcpp_action::ClientGoalHandle<lab3_interfaces::action::ExecuteTask>::WrappedResult const&)>, boost::signals2::mutex>
+[WARN] [1796126827.905839324] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126827.906174049] [SmHotelCleaning]: [FSM] replace_blanket -> SUCCESS: Встановлено: легке покривало (літо)
+[INFO] [1796126827.906931175] [SmHotelCleaning]: Event: smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>
+[INFO] [1796126827.907810593] [StReplaceLightBlanket]: TRANSITION RULE TRIGGERED: smacc2::Transition<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot>, lab3_hotel_fsm::StMissionComplete, smacc2::default_transition_tags::SUCCESS, boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >, &boost::statechart::detail::no_context<smacc2::EvCbSuccess<lab3_hotel_fsm::CbExecuteTask, lab3_hotel_fsm::OrRobot> >::no_function>
+[WARN] [1796126827.909588273] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126827.910020814] [SmHotelCleaning]: Notification state exit: leaving state 0x72a1703b9020
+[INFO] [1796126827.910447844] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnExit, current Behavior: lab3_hotel_fsm::CbExecuteTask
+[INFO] [1796126827.911274321] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - join async onEntry thread
+[INFO] [1796126827.911693395] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] onExit - Creating asynchronous onExit thread
+[WARN] [1796126827.912122118] [SmHotelCleaning]: Exiting state: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126827.912660349] [SmHotelCleaning]: Notification state disposing: leaving state0x72a1703b9020
+[INFO] [1796126827.912149550] [SmHotelCleaning]: [lab3_hotel_fsm::CbExecuteTask] asynchronous onExit done.
+[INFO] [1796126827.913467630] [SmHotelCleaning]: [SmaccSignal] Object signal disconnecting 126037698961168
+[WARN] [1796126827.913904408] [SmHotelCleaning]: [smacc2::ISmaccClientBehavior] Client behavior deallocated
+[WARN] [1796126827.914282706] [SmHotelCleaning]: State exit: lab3_hotel_fsm::StReplaceLightBlanket
+[INFO] [1796126827.914741867] [StMissionComplete]: [lab3_hotel_fsm::StMissionComplete] Creating state 
+[INFO] [1796126827.915171742] [StMissionComplete]: [lab3_hotel_fsm::StMissionComplete] Initializing orthogonal: lab3_hotel_fsm::OrRobot
+[INFO] [1796126827.916738472] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] InitState: lab3_hotel_fsm::StMissionComplete.
+[WARN] [1796126827.917473296] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StMissionComplete
+[INFO] [1796126827.917834822] [StMissionComplete]: [FSM] >>> StMissionComplete: номер прибрано
+[INFO] [1796126827.918153376] [SmHotelCleaning]: [lab3_hotel_fsm::StMissionComplete] State OnEntry code finished.
+[INFO] [1796126827.918455679] [SmHotelCleaning]: [Orthogonal: lab3_hotel_fsm::OrRobot] OnEntry -> empty orthogonal (no client behavior).
+[WARN] [1796126827.919080043] [SmHotelCleaning]: [StateMachine] Setting state active: lab3_hotel_fsm::StMissionComplete
+[INFO] [1796126828.058889244] [SMACC]: Polling loop exited. Terminating scheduler...
+[INFO] [1796126828.059331062] [SmHotelCleaning]: [SignalDetector] Terminating scheduler...
+[INFO] [1796126828.059797897] [SMACC]: Waiting for scheduler thread to join...
+[INFO] [1796126828.060232702] [SMACC]: Scheduler thread terminated. Shutdown complete.
+[INFO] [1796126828.060681242] [SmHotelCleaning]: Finishing State Machine

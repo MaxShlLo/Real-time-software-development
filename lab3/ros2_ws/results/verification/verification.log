@@ -1,0 +1,21 @@
+PASS bt_winter
+PASS bt_summer
+PASS bt_spring
+PASS bt_autumn
+PASS bt_winter_failure
+PASS fsm_winter
+PASS fsm_summer
+PASS fsm_spring
+PASS fsm_autumn
+PASS fsm_winter_failure
+[INFO] [1796126842.187390457] [delay_sim]: Kp=  5.0 T= 50 мс dt_loop=  0 мс comp=ні  | x_max=0.0500 перерег.=    0.0 % t_вст=  0.70 с амплітуда_автокол.=0.00000 x_кін=0.0500
+[INFO] [1796126842.199774281] [delay_sim]: Траєкторію записано у no_delay.csv
+
+[INFO] [1796126843.175603532] [delay_sim]: Kp=  5.0 T= 50 мс dt_loop=150 мс comp=ні  | x_max=0.0799 перерег.=   59.8 % t_вст=  2.58 с амплітуда_автокол.=0.00000 x_кін=0.0500
+[INFO] [1796126843.186614868] [delay_sim]: Траєкторію записано у delay.csv
+
+[INFO] [1796126844.143777115] [delay_sim]: Kp=  5.0 T= 50 мс dt_loop=150 мс comp=так | x_max=0.0579 перерег.=   15.8 % t_вст=  2.22 с амплітуда_автокол.=0.00013 x_кін=0.0500
+[INFO] [1796126844.156038049] [delay_sim]: Траєкторію записано у compensated.csv
+
+PASS ros2_control
+ALL PASS 15

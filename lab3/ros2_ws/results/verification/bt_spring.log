@@ -1,0 +1,81 @@
+----------------
+clean_room
+   PrepareBedding
+      bedding_complete
+         check_bedding
+         restock_bedding
+   RemoveStains
+      stain_handling
+         RetryUntilSuccessful
+            clean_stain
+         ForceFailure
+            report_issue
+   replace_linen
+   ReplaceBlanket
+      Switch3
+         warm_duvet
+         light_blanket
+         autumn_duvet
+         spring_duvet
+----------------
+[INFO] [1796126812.614471925] [bt_orchestrator]: [BT] Старт місії, сезон: spring
+[1796126812.615]: clean_room                [36mIDLE[0m -> [33mRUNNING[0m
+[1796126812.615]: PrepareBedding            [36mIDLE[0m -> [33mRUNNING[0m
+[1796126812.615]: bedding_complete          [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126812.614683085] [bt_orchestrator]: [BT] check_bedding -> ціль 'check_bedding' ()
+[1796126812.616]: check_bedding             [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126812.709519461] [bt_orchestrator]: [BT] check_bedding -> FAILURE: Бракує: pillow
+[1796126812.710]: check_bedding             [33mRUNNING[0m -> [31mFAILURE[0m
+[INFO] [1796126812.709721534] [bt_orchestrator]: [BT] restock_bedding -> ціль 'restock_bedding' (pillow)
+[1796126812.710]: restock_bedding           [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126812.803818518] [bt_orchestrator]: [BT] restock_bedding -> SUCCESS: Доставлено з візка: pillow
+[1796126812.804]: restock_bedding           [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126812.804]: check_bedding             [31mFAILURE[0m -> [36mIDLE[0m
+[1796126812.804]: restock_bedding           [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126812.804]: bedding_complete          [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126812.804]: bedding_complete          [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126812.804]: PrepareBedding            [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126812.804]: RemoveStains              [36mIDLE[0m -> [33mRUNNING[0m
+[1796126812.804]: stain_handling            [36mIDLE[0m -> [33mRUNNING[0m
+[1796126812.804]: RetryUntilSuccessful      [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126812.804241049] [bt_orchestrator]: [BT] clean_stain -> ціль 'clean_stain' ()
+[1796126812.805]: clean_stain               [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126812.897810804] [bt_orchestrator]: [BT] clean_stain -> FAILURE: Пляма залишилась (спроба 1)
+[1796126812.898]: clean_stain               [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126812.898]: clean_stain               [31mFAILURE[0m -> [36mIDLE[0m
+[INFO] [1796126812.897950890] [bt_orchestrator]: [BT] clean_stain -> ціль 'clean_stain' ()
+[1796126812.898]: clean_stain               [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126812.991468815] [bt_orchestrator]: [BT] clean_stain -> FAILURE: Пляма залишилась (спроба 2)
+[1796126812.992]: clean_stain               [33mRUNNING[0m -> [31mFAILURE[0m
+[1796126812.992]: clean_stain               [31mFAILURE[0m -> [36mIDLE[0m
+[INFO] [1796126812.991743626] [bt_orchestrator]: [BT] clean_stain -> ціль 'clean_stain' ()
+[1796126812.992]: clean_stain               [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126813.086044627] [bt_orchestrator]: [BT] clean_stain -> SUCCESS: Пляму видалено (спроба 3)
+[1796126813.086]: clean_stain               [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.086]: clean_stain               [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.086]: RetryUntilSuccessful      [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.086]: RetryUntilSuccessful      [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.086]: stain_handling            [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.086]: stain_handling            [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.086]: RemoveStains              [33mRUNNING[0m -> [32mSUCCESS[0m
+[INFO] [1796126813.086267439] [bt_orchestrator]: [BT] replace_linen -> ціль 'replace_linen' ()
+[1796126813.086]: replace_linen             [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126813.181362050] [bt_orchestrator]: [BT] replace_linen -> SUCCESS: Постільну білизну замінено
+[1796126813.181]: replace_linen             [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.181]: ReplaceBlanket            [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126813.181606964] [bt_orchestrator]: [BT] spring_duvet -> ціль 'replace_blanket' (all_season_duvet)
+[1796126813.182]: spring_duvet              [36mIDLE[0m -> [33mRUNNING[0m
+[1796126813.182]: Switch3                   [36mIDLE[0m -> [33mRUNNING[0m
+[INFO] [1796126813.277550744] [bt_orchestrator]: [BT] spring_duvet -> SUCCESS: Встановлено: демісезонна ковдра (весна/осінь)
+[1796126813.278]: spring_duvet              [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.278]: spring_duvet              [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.278]: Switch3                   [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.278]: Switch3                   [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.278]: ReplaceBlanket            [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.278]: PrepareBedding            [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.278]: RemoveStains              [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.278]: replace_linen             [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.278]: ReplaceBlanket            [32mSUCCESS[0m -> [36mIDLE[0m
+[1796126813.278]: clean_room                [33mRUNNING[0m -> [32mSUCCESS[0m
+[1796126813.278]: clean_room                [32mSUCCESS[0m -> [36mIDLE[0m
+[INFO] [1796126813.288141971] [bt_orchestrator]: [BT] Місію завершено зі статусом SUCCESS за 0.7 с

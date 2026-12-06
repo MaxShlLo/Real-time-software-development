@@ -1,0 +1,10 @@
+# Generated colcon files, including runs started from results by mistake.
+**/ros2_ws/build/
+**/ros2_ws/install/
+**/ros2_ws/log/
+**/ros2_ws/results/build/
+**/ros2_ws/results/install/
+**/ros2_ws/results/log/
+
+# Temporary Word lock files.
+~$*.docx

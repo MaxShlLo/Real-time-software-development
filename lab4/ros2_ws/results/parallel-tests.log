@@ -1,0 +1,157 @@
+Starting >>> lab4_testing
+UpdateCTestConfiguration  from :/ros2_ws/build/lab4_testing/CTestConfiguration.ini
+Parse Config file:/ros2_ws/build/lab4_testing/CTestConfiguration.ini
+   Site: a233f626011b
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261206-1644 - Experimental
+UpdateCTestConfiguration  from :/ros2_ws/build/lab4_testing/CTestConfiguration.ini
+Parse Config file:/ros2_ws/build/lab4_testing/CTestConfiguration.ini
+Test project /ros2_ws/build/lab4_testing
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 4
+    Start 4: test_battery_monitor
+
+4: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_battery_monitor.gtest.xml" "--package-name" "lab4_testing" "--output-file" "/ros2_ws/build/lab4_testing/ament_cmake_gmock/test_battery_monitor.txt" "--command" "/ros2_ws/build/lab4_testing/test_battery_monitor" "--gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_battery_monitor.gtest.xml"
+4: Working Directory: /ros2_ws/build/lab4_testing
+4: Test timeout computed to be: 30
+test 3
+    Start 3: test_filter_node
+
+3: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_node.gtest.xml" "--package-name" "lab4_testing" "--output-file" "/ros2_ws/build/lab4_testing/ament_cmake_gtest/test_filter_node.txt" "--env" "ROS_DOMAIN_ID=144" "--command" "/ros2_ws/build/lab4_testing/test_filter_node" "--gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_node.gtest.xml"
+3: Working Directory: /ros2_ws/build/lab4_testing
+3: Test timeout computed to be: 30
+test 2
+    Start 2: test_filter_death
+
+2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_death.gtest.xml" "--package-name" "lab4_testing" "--output-file" "/ros2_ws/build/lab4_testing/ament_cmake_gtest/test_filter_death.txt" "--env" "GTEST_DEATH_TEST_STYLE=threadsafe" "--command" "/ros2_ws/build/lab4_testing/test_filter_death" "--gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_death.gtest.xml"
+2: Working Directory: /ros2_ws/build/lab4_testing
+2: Test timeout computed to be: 60
+test 1
+    Start 1: test_low_pass_filter
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_low_pass_filter.gtest.xml" "--package-name" "lab4_testing" "--output-file" "/ros2_ws/build/lab4_testing/ament_cmake_gtest/test_low_pass_filter.txt" "--command" "/ros2_ws/build/lab4_testing/test_low_pass_filter" "--gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_low_pass_filter.gtest.xml"
+1: Working Directory: /ros2_ws/build/lab4_testing
+1: Test timeout computed to be: 60
+2: -- run_test.py: extra environment variables:
+2:  - GTEST_DEATH_TEST_STYLE=threadsafe
+2: -- run_test.py: invoking following command in '/ros2_ws/build/lab4_testing':
+2:  - /ros2_ws/build/lab4_testing/test_filter_death --gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_death.gtest.xml
+4: -- run_test.py: invoking following command in '/ros2_ws/build/lab4_testing':
+4:  - /ros2_ws/build/lab4_testing/test_battery_monitor --gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_battery_monitor.gtest.xml
+3: -- run_test.py: extra environment variables:
+3:  - ROS_DOMAIN_ID=144
+3: -- run_test.py: invoking following command in '/ros2_ws/build/lab4_testing':
+3:  - /ros2_ws/build/lab4_testing/test_filter_node --gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_node.gtest.xml
+1: -- run_test.py: invoking following command in '/ros2_ws/build/lab4_testing':
+1:  - /ros2_ws/build/lab4_testing/test_low_pass_filter --gtest_output=xml:/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_low_pass_filter.gtest.xml
+2: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc
+2: [==========] Running 3 tests from 1 test suite.
+2: [----------] Global test environment set-up.
+2: [----------] 3 tests from FilterDeathTest
+2: [ RUN      ] FilterDeathTest.EmptyArrayAborts
+1: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc
+1: [==========] Running 6 tests from 1 test suite.
+1: [----------] Global test environment set-up.
+1: [----------] 6 tests from LowPassFilterTest
+1: [ RUN      ] LowPassFilterTest.PreservesConstantSignal
+1: [       OK ] LowPassFilterTest.PreservesConstantSignal (0 ms)
+1: [ RUN      ] LowPassFilterTest.ComputesKnownStepResponse
+1: [       OK ] LowPassFilterTest.ComputesKnownStepResponse (0 ms)
+1: [ RUN      ] LowPassFilterTest.AlphaOnePassesInputThrough
+1: [       OK ] LowPassFilterTest.AlphaOnePassesInputThrough (0 ms)
+1: [ RUN      ] LowPassFilterTest.AttenuatesResidualOscillation
+1: [       OK ] LowPassFilterTest.AttenuatesResidualOscillation (0 ms)
+2: [       OK ] FilterDeathTest.EmptyArrayAborts (18 ms)
+1: [ RUN      ] LowPassFilterTest.TreatsArraysAsIndependentRecords
+2: [ RUN      ] FilterDeathTest.NanArrayAborts
+1: [       OK ] LowPassFilterTest.TreatsArraysAsIndependentRecords (0 ms)
+1: [ RUN      ] LowPassFilterTest.RejectsInvalidAlphaWithException
+1: [       OK ] LowPassFilterTest.RejectsInvalidAlphaWithException (0 ms)
+1: [----------] 6 tests from LowPassFilterTest (1 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 6 tests from 1 test suite ran. (1 ms total)
+1: [  PASSED  ] 6 tests.
+1: -- run_test.py: return code 0
+1: -- run_test.py: inject classname prefix into gtest result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_low_pass_filter.gtest.xml'
+2: [       OK ] FilterDeathTest.NanArrayAborts (19 ms)
+2: [ RUN      ] FilterDeathTest.InfiniteArrayAborts
+1: -- run_test.py: verify result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_low_pass_filter.gtest.xml'
+4: [==========] Running 8 tests from 1 test suite.
+4: [----------] Global test environment set-up.
+4: [----------] 8 tests from BatteryMonitorTest
+4: [ RUN      ] BatteryMonitorTest.NormalVoltageSetsGreenAndPublishesFalse
+3: Running main() from /opt/ros/jazzy/src/gtest_vendor/src/gtest_main.cc
+3: [==========] Running 2 tests from 1 test suite.
+3: [----------] Global test environment set-up.
+3: [----------] 2 tests from FilterNodeTest
+3: [ RUN      ] FilterNodeTest.PublishesExpectedFilteredArray
+2: [       OK ] FilterDeathTest.InfiniteArrayAborts (27 ms)
+2: [----------] 3 tests from FilterDeathTest (66 ms total)
+2: 
+2: [----------] Global test environment tear-down
+2: [==========] 3 tests from 1 test suite ran. (66 ms total)
+1/4 Test #1: test_low_pass_filter .............   Passed    0.16 sec
+2: [  PASSED  ] 3 tests.
+2: -- run_test.py: return code 0
+2: -- run_test.py: inject classname prefix into gtest result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_death.gtest.xml'
+4: [       OK ] BatteryMonitorTest.NormalVoltageSetsGreenAndPublishesFalse (38 ms)
+4: [ RUN      ] BatteryMonitorTest.UnderVoltageLogsExactlyOnceAndStops
+2: -- run_test.py: verify result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_death.gtest.xml'
+3: [INFO] [1796575475.175066376] [lab4_filter_1270_1.low_pass_filter]: Ready: raw_data -> filtered_data; alpha=0.25
+3: [INFO] [1796575475.181467704] [lab4_filter_1270_1.low_pass_filter]: Filtered 4 samples
+4: [       OK ] BatteryMonitorTest.UnderVoltageLogsExactlyOnceAndStops (14 ms)
+4: [ RUN      ] BatteryMonitorTest.WatchdogStopsOnThirdMissingTick
+3: [       OK ] FilterNodeTest.PublishesExpectedFilteredArray (56 ms)
+3: [ RUN      ] FilterNodeTest.PublishesMultipleIndependentArrays
+4: [       OK ] BatteryMonitorTest.WatchdogStopsOnThirdMissingTick (12 ms)
+4: [ RUN      ] BatteryMonitorTest.ResetFaultSucceedsAfterFreshSafeVoltage
+3: [INFO] [1796575475.202175122] [lab4_filter_1270_2.low_pass_filter]: Ready: raw_data -> filtered_data; alpha=0.25
+2/4 Test #2: test_filter_death ................   Passed    0.21 sec
+3: [INFO] [1796575475.206375256] [lab4_filter_1270_2.low_pass_filter]: Filtered 3 samples
+3: [INFO] [1796575475.211728697] [lab4_filter_1270_2.low_pass_filter]: Filtered 2 samples
+4: [       OK ] BatteryMonitorTest.ResetFaultSucceedsAfterFreshSafeVoltage (12 ms)
+4: [ RUN      ] BatteryMonitorTest.RejectsResetWhileVoltageIsUnsafe
+4: [       OK ] BatteryMonitorTest.RejectsResetWhileVoltageIsUnsafe (10 ms)
+4: [ RUN      ] BatteryMonitorTest.FreshMessageRestartsWatchdogCounter
+3: [       OK ] FilterNodeTest.PublishesMultipleIndependentArrays (29 ms)
+3: [----------] 2 tests from FilterNodeTest (86 ms total)
+3: 
+3: [----------] Global test environment tear-down
+4: [       OK ] BatteryMonitorTest.FreshMessageRestartsWatchdogCounter (10 ms)
+3: [==========] 2 tests from 1 test suite ran. (86 ms total)
+4: [ RUN      ] BatteryMonitorTest.NonFiniteVoltageCausesSensorFault
+3: [  PASSED  ] 2 tests.
+4: [       OK ] BatteryMonitorTest.NonFiniteVoltageCausesSensorFault (10 ms)
+4: [ RUN      ] BatteryMonitorTest.ThresholdVoltageIsSafe
+4: [       OK ] BatteryMonitorTest.ThresholdVoltageIsSafe (9 ms)
+4: [----------] 8 tests from BatteryMonitorTest (118 ms total)
+4: 
+4: [----------] Global test environment tear-down
+4: [==========] 8 tests from 1 test suite ran. (119 ms total)
+4: [  PASSED  ] 8 tests.
+3: -- run_test.py: return code 0
+3: -- run_test.py: inject classname prefix into gtest result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_node.gtest.xml'
+3: -- run_test.py: verify result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_filter_node.gtest.xml'
+4: -- run_test.py: return code 0
+4: -- run_test.py: inject classname prefix into gtest result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_battery_monitor.gtest.xml'
+4: -- run_test.py: verify result file '/ros2_ws/build/lab4_testing/test_results/lab4_testing/test_battery_monitor.gtest.xml'
+3/4 Test #3: test_filter_node .................   Passed    0.39 sec
+4/4 Test #4: test_battery_monitor .............   Passed    0.41 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Label Time Summary:
+gmock    =   0.41 sec*proc (1 test)
+gtest    =   0.75 sec*proc (3 tests)
+
+Total Test time (real) =   0.46 sec
+Finished <<< lab4_testing [0.72s]
+
+Summary: 1 package finished [1.10s]

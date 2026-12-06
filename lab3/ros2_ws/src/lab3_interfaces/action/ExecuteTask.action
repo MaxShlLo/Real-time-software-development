@@ -1,0 +1,12 @@
+# Goal
+string task
+string argument
+---
+# Result
+bool success
+string message
+string data
+---
+# Feedback
+float32 progress
+string status

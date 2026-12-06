@@ -1,0 +1,3 @@
+[INFO] [1796582878.967239023] [lab4_runtime_226.low_pass_filter]: Ready: raw_data -> filtered_data; alpha=0.25
+[INFO] [1796582879.142247167] [lab4_runtime_226.low_pass_filter]: Filtered 4 samples
+[INFO] [1796582882.622416532] [rclcpp]: signal_handler(SIGINT/SIGTERM)

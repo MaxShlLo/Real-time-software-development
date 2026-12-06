@@ -1,0 +1,12 @@
+Starting >>> lab3_interfaces
+Starting >>> lab3_control
+Finished <<< lab3_control [6.60s]
+Finished <<< lab3_interfaces [14.6s]
+Starting >>> lab3_hotel
+Finished <<< lab3_hotel [5.70s]
+Starting >>> lab3_hotel_fsm
+[Processing: lab3_hotel_fsm]
+[Processing: lab3_hotel_fsm]
+Finished <<< lab3_hotel_fsm [1min 22s]
+
+Summary: 4 packages finished [1min 43s]

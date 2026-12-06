@@ -1,0 +1,6 @@
+[INFO] [1796126794.745324341] [room_service_executor]: Виконавець навичок запущено (action: /execute_task)
+[INFO] [1796126794.839526425] [room_service_executor]: Отримано ціль: task='check_bedding' argument=''
+[INFO] [1796126794.861910823] [room_service_executor]: Запит на скасування навички
+[INFO] [1796126794.975965864] [room_service_executor]: Отримано ціль: task='check_bedding' argument=''
+[WARN] [1796126795.788994124] [room_service_executor]: [FAILURE] check_bedding: Бракує: pillow
+[INFO] [1796126795.797735050] [room_service_executor]: Отримано ціль: task='replace_linen' argument=''

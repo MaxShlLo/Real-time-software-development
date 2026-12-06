@@ -1,0 +1,106 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-01-12-07-27-852339-d96e7d98a463-3011
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [3014]
+[INFO] [ros2_control_node-2]: process started with pid [3015]
+[INFO] [spawner-3]: process started with pid [3016]
+[INFO] [spawner-4]: process started with pid [3017]
+[INFO] [spawner-5]: process started with pid [3018]
+[robot_state_publisher-1] [INFO] [1796126848.316668637] [robot_state_publisher]: Robot initialized
+[ros2_control_node-2] [INFO] [1796126848.446566388] [controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[ros2_control_node-2] [INFO] [1796126848.764622343] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[ros2_control_node-2] [INFO] [1796126848.764766677] [controller_manager]: update rate is 20 Hz
+[ros2_control_node-2] [INFO] [1796126848.764773369] [controller_manager]: Overruns handling is : enabled
+[ros2_control_node-2] [INFO] [1796126848.764790121] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-2] [WARN] [1796126848.764931790] [controller_manager]: Could not enable FIFO RT scheduling policy: with error number <1>(Operation not permitted). See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-2] [INFO] [1796126848.775583423] [controller_manager]: Received robot description from topic.
+[ros2_control_node-2] [INFO] [1796126848.775682451] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[ros2_control_node-2] [INFO] [1796126848.897216251] [controller_manager]: Loading hardware 'SimJoint' 
+[ros2_control_node-2] [INFO] [1796126848.966165512] [controller_manager]: Loaded hardware 'SimJoint' from plugin 'lab3_control/SimJointHardware'
+[ros2_control_node-2] [INFO] [1796126848.966345544] [controller_manager]: Initialize hardware 'SimJoint' 
+[ros2_control_node-2] [INFO] [1796126848.977414538] [SimJointHardware]: Привід 'joint1': a_max=0.50 рад/с^2, dt_actuation=100 мс, dt_feedback=50 мс
+[ros2_control_node-2] [INFO] [1796126848.977485983] [controller_manager]: Successful initialization of hardware 'SimJoint'
+[ros2_control_node-2] [INFO] [1796126848.977972856] [controller_manager]: Activating component 'SimJoint'.
+[ros2_control_node-2] [INFO] [1796126848.977988836] [resource_manager]: 'configure' hardware 'SimJoint' 
+[ros2_control_node-2] [INFO] [1796126848.977993685] [resource_manager]: Successful 'configure' of hardware 'SimJoint'
+[ros2_control_node-2] [INFO] [1796126848.977998154] [resource_manager]: 'activate' hardware 'SimJoint' 
+[ros2_control_node-2] [INFO] [1796126848.978016749] [SimJointHardware]: Привід активовано, x=0, v=0
+[ros2_control_node-2] [INFO] [1796126848.978022390] [resource_manager]: Successful 'activate' of hardware 'SimJoint'
+[ros2_control_node-2] [INFO] [1796126848.978094026] [controller_manager]: Registering statistics for : SimJoint
+[ros2_control_node-2] [INFO] [1796126848.978257115] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[ros2_control_node-2] [INFO] [1796126848.989495360] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[ros2_control_node-2] [INFO] [1796126848.989585631] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2_control_node-2] [INFO] [1796126849.116227796] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /ros2_ws/install/lab3_control/share/lab3_control/config/controllers.yaml 
+[spawner-3] [INFO] [1796126849.182984691] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-2] [INFO] [1796126849.185361116] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[ros2_control_node-2] [INFO] [1796126849.185724936] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2_control_node-2] [INFO] [1796126849.319180687] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[ros2_control_node-2] [INFO] [1796126849.365861864] [controller_manager]: Successfully switched controllers!
+[spawner-3] [INFO] [1796126849.417432890] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[INFO] [spawner-3]: process has finished cleanly [pid 3016]
+[ros2_control_node-2] [INFO] [1796126849.962226603] [controller_manager]: Loading controller : 'p_controller_compensated' of type 'lab3_control/PPositionController'
+[ros2_control_node-2] [INFO] [1796126849.962303438] [controller_manager]: Loading controller 'p_controller_compensated'
+[ros2_control_node-2] [INFO] [1796126849.987821284] [controller_manager]: Controller 'p_controller_compensated' node arguments: --ros-args --params-file /ros2_ws/install/lab3_control/share/lab3_control/config/controllers.yaml 
+[spawner-5] [INFO] [1796126850.028911041] [spawner_p_controller_compensated]: Loaded p_controller_compensated
+[ros2_control_node-2] [INFO] [1796126850.030946560] [controller_manager]: Configuring controller: 'p_controller_compensated'
+[ros2_control_node-2] [INFO] [1796126850.041902810] [p_controller_compensated]: Контролер сконфігуровано для 'joint1'
+[INFO] [spawner-5]: process has finished cleanly [pid 3018]
+[spawner-4] [INFO] [1796126850.555350127] [spawner_p_controller]: waiting for service /controller_manager/list_controllers to become available...
+[ros2_control_node-2] [INFO] [1796126851.308518092] [controller_manager]: Loading controller : 'p_controller' of type 'lab3_control/PPositionController'
+[ros2_control_node-2] [INFO] [1796126851.308574019] [controller_manager]: Loading controller 'p_controller'
+[ros2_control_node-2] [INFO] [1796126851.309029532] [controller_manager]: Controller 'p_controller' node arguments: --ros-args --params-file /ros2_ws/install/lab3_control/share/lab3_control/config/controllers.yaml 
+[spawner-4] [INFO] [1796126851.367349550] [spawner_p_controller]: Loaded p_controller
+[ros2_control_node-2] [INFO] [1796126851.368875003] [controller_manager]: Configuring controller: 'p_controller'
+[ros2_control_node-2] [INFO] [1796126851.370230393] [p_controller]: Контролер сконфігуровано для 'joint1'
+[ros2_control_node-2] [INFO] [1796126851.417972274] [controller_manager]: Activating controllers: [ p_controller ]
+[ros2_control_node-2] [INFO] [1796126851.465778477] [p_controller]: АКТИВОВАНО: Kp=5.00, ціль=0.050 рад, компенсація=ні (150 мс)
+[ros2_control_node-2] [INFO] [1796126851.466023411] [controller_manager]: Successfully switched controllers!
+[spawner-4] [INFO] [1796126851.516970379] [spawner_p_controller]: Configured and activated p_controller
+[INFO] [spawner-4]: process has finished cleanly [pid 3017]
+[ros2_control_node-2] [INFO] [1796126857.289796055] [controller_manager]: Activating controllers: [ p_controller_compensated ]
+[ros2_control_node-2] [WARN] [1796126857.289900853] [controller_manager]: Unable to activate controller 'p_controller_compensated' since the command interface 'joint1/velocity' is currently claimed by another controller.
+[ros2_control_node-2] [INFO] [1796126859.030461051] [controller_manager]: Deactivating controllers: [ p_controller ]
+[ros2_control_node-2] [INFO] [1796126859.065621558] [p_controller]: ДЕАКТИВОВАНО: команда швидкості = 0
+[ros2_control_node-2] [INFO] [1796126859.065789436] [controller_manager]: Deactivated controllers: [ p_controller ]
+[ros2_control_node-2] [INFO] [1796126859.065823210] [controller_manager]: Successfully switched controllers!
+[ros2_control_node-2] [INFO] [1796126860.883428303] [controller_manager]: Activating controllers: [ p_controller_compensated ]
+[ros2_control_node-2] [INFO] [1796126860.915598954] [p_controller_compensated]: АКТИВОВАНО: Kp=5.00, ціль=0.050 рад, компенсація=так (150 мс)
+[ros2_control_node-2] [INFO] [1796126860.915773921] [controller_manager]: Activated controllers: [ p_controller_compensated ]
+[ros2_control_node-2] [INFO] [1796126860.915815309] [controller_manager]: Successfully switched controllers!
+[ros2_control_node-2] [INFO] [1796126865.303556173] [p_controller_compensated]: Нова ціль: 0.1000 рад
+[ros2_control_node-2] [WARN] [1796126869.281307849] [controller_manager]: Controller Manager: to switch controllers you need to specify a strictness level of controller_manager_msgs::SwitchController::STRICT (2) or ::BEST_EFFORT (1). When unspecified, the default is BEST_EFFORT
+[ros2_control_node-2] [INFO] [1796126869.281359918] [controller_manager]: Activating controllers: [ p_controller ]
+[ros2_control_node-2] [INFO] [1796126869.281364877] [controller_manager]: Deactivating controllers: [ p_controller_compensated ]
+[ros2_control_node-2] [INFO] [1796126869.315559100] [controller_manager]: Requested controller switch from non-realtime loop
+[ros2_control_node-2] [INFO] [1796126869.315637488] [p_controller_compensated]: ДЕАКТИВОВАНО: команда швидкості = 0
+[ros2_control_node-2] [INFO] [1796126869.315680770] [p_controller]: АКТИВОВАНО: Kp=5.00, ціль=0.050 рад, компенсація=ні (150 мс)
+[ros2_control_node-2] [INFO] [1796126869.315725335] [controller_manager]: Deactivated controllers: [ p_controller_compensated ]
+[ros2_control_node-2] [INFO] [1796126869.315731356] [controller_manager]: Activated controllers: [ p_controller ]
+[ros2_control_node-2] [INFO] [1796126869.315734021] [controller_manager]: Successfully switched controllers!
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [ros2_control_node-2]: sending signal 'SIGINT' to process[ros2_control_node-2]
+[INFO] [robot_state_publisher-1]: sending signal 'SIGINT' to process[robot_state_publisher-1]
+[ros2_control_node-2] [INFO] [1796126869.537016646] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2_control_node-2] [INFO] [1796126869.537229810] [controller_manager]: Shutdown request received....
+[ros2_control_node-2] [INFO] [1796126869.537537684] [controller_manager]: Shutting down all controllers in the controller manager.
+[ros2_control_node-2] [INFO] [1796126869.537595283] [controller_manager]: Deactivating controller 'p_controller'
+[ros2_control_node-2] [INFO] [1796126869.537682639] [p_controller]: ДЕАКТИВОВАНО: команда швидкості = 0
+[ros2_control_node-2] [INFO] [1796126869.537718717] [controller_manager]: Shutting down controller 'p_controller'
+[ros2_control_node-2] [INFO] [1796126869.537948392] [controller_manager]: Shutting down controller 'p_controller_compensated'
+[ros2_control_node-2] [INFO] [1796126869.538035057] [controller_manager]: Deactivating controller 'joint_state_broadcaster'
+[ros2_control_node-2] [INFO] [1796126869.538069753] [controller_manager]: Shutting down controller 'joint_state_broadcaster'
+[ros2_control_node-2] [INFO] [1796126869.538145386] [resource_manager]: 'deactivate' hardware 'SimJoint' 
+[ros2_control_node-2] [INFO] [1796126869.538168630] [resource_manager]: Successful 'deactivate' of hardware 'SimJoint'
+[ros2_control_node-2] [INFO] [1796126869.538172918] [resource_manager]: 'shutdown' hardware 'SimJoint' 
+[ros2_control_node-2] [INFO] [1796126869.538176275] [resource_manager]: Successful 'shutdown' of hardware 'SimJoint'
+[ros2_control_node-2] [INFO] [1796126869.538245686] [controller_manager]: Shutting down the controller manager.
+[ros2_control_node-2] [ERROR] [1796126869.538589358] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+[ros2_control_node-2] [ERROR] [1796126869.538589433] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+[robot_state_publisher-1] [INFO] [1796126869.537026652] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2_control_node-2] [INFO] [1796126869.543114819] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-1] [INFO] [1796126869.544950469] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2_control_node-2] [INFO] [1796126869.565918605] [controller_manager.pal_statistics]: Async messages lost 0
+[ros2_control_node-2] [INFO] [1796126869.565966456] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[ros2_control_node-2] [INFO] [1796126869.568177277] [controller_manager.pal_statistics]: Async messages lost 0
+[ros2_control_node-2] [INFO] [1796126869.568207054] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 3014]
+[INFO] [ros2_control_node-2]: process has finished cleanly [pid 3015]
